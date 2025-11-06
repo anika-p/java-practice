@@ -1,0 +1,184 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+"version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "exception3",
+            "request": "launch",
+            "mainClass": "exception3",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "exception2",
+            "request": "launch",
+            "mainClass": "exception2",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "exception1",
+            "request": "launch",
+            "mainClass": "exception1",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Str",
+            "request": "launch",
+            "mainClass": "Str",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "absQ2",
+            "request": "launch",
+            "mainClass": "absQ2",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "absQ1",
+            "request": "launch",
+            "mainClass": "absQ1",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "abs2",
+            "request": "launch",
+            "mainClass": "abs2",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "abs1",
+            "request": "launch",
+            "mainClass": "abs1",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "program1",
+            "request": "launch",
+            "mainClass": "program1",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "poly2",
+            "request": "launch",
+            "mainClass": "poly2",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "poly1",
+            "request": "launch",
+            "mainClass": "poly1",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "encaps",
+            "request": "launch",
+            "mainClass": "encaps",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "pattern4",
+            "request": "launch",
+            "mainClass": "pattern4",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "pattern3",
+            "request": "launch",
+            "mainClass": "pattern3",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "pattern2",
+            "request": "launch",
+            "mainClass": "pattern2",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "pattern1",
+            "request": "launch",
+            "mainClass": "pattern1",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "stat",
+            "request": "launch",
+            "mainClass": "stat",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Arrobj",
+            "request": "launch",
+            "mainClass": "Arrobj",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "newarr",
+            "request": "launch",
+            "mainClass": "newarr",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "twoD",
+            "request": "launch",
+            "mainClass": "twoD",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "p1",
+            "request": "launch",
+            "mainClass": "p1",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "array4",
+            "request": "launch",
+            "mainClass": "array4",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "array4",
+            "request": "launch",
+            "mainClass": "array4",
+            "projectName": "Java Practice_615cbf6"
+        },
+        {
+            "type": "java",
+            "name": "p1",
+            "request": "launch",
+            "mainClass": "p1",
+            "projectName": "Java Practice_615cbf6"
+        },
+        {
+            "type": "java",
+            "name": "Launch p1 (Positive/Negative/Zero Checker)",
+            "request": "launch",
+            "mainClass": "p1",
+            "cwd": "${workspaceFolder}",
+            "projectName": "Java Practice"
+        }
+    ]
+}
